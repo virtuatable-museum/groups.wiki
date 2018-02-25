@@ -1,0 +1,1 @@
+# Updating the rights of a group

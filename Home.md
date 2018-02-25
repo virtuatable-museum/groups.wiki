@@ -8,3 +8,8 @@
 * [Obtaining informations about a group](https://github.com/jdr-tools/groups/wiki/Obtaining-informations-about-a-group)
 * [Updating the rights of a group](https://github.com/jdr-tools/groups/wiki/Updating-the-rights-of-a-group)
 * [Updating the routes of a group](https://github.com/jdr-tools/groups/wiki/Updating-the-routes-of-a-group)
+
+## Useful pages
+
+* [Generic API errors](https://github.com/jdr-tools/gateway/wiki/Generic-API-errors)
+* [Requests trivias](https://github.com/jdr-tools/gateway/wiki/Requests-trivias)

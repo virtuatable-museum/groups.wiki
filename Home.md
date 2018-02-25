@@ -1,5 +1,9 @@
 # Groups service
 
+## Description
+
+This service handles actions about the groups. A group gathers several accounts, giving them the same accesses to several rights and routes in the application.
+
 ## Available routes
 
 * [Creating a group](https://github.com/jdr-tools/groups/wiki/Creating-a-group)
